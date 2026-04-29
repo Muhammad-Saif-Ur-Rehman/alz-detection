@@ -1,0 +1,49 @@
+.DS_Store
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python / backend artifacts
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.coverage
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.tox/
+backend/.coverage
+
+# Notebook checkpoints
+backend/Notebook/.ipynb_checkpoints/
+
+# Environments and secrets
+.env
+.env.*
+.flaskenv
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+.venv/
+venv/
+backend/.venv/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+tmp/
+
